@@ -1,0 +1,23 @@
+# Secrets & credentials
+cookies.txt
+.env
+.env.*
+
+# Downloaded media
+downloads/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
