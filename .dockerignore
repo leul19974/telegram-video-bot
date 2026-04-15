@@ -1,0 +1,22 @@
+# Secrets — never bake into images
+cookies.txt
+.env
+.env.*
+
+# Git metadata
+.git/
+.gitignore
+
+# Downloaded media
+downloads/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/

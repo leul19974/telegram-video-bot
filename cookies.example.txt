@@ -1,0 +1,6 @@
+# Netscape HTTP Cookie File
+# Copy this file to cookies.txt and fill in your real values.
+# NEVER commit cookies.txt with real credentials to version control.
+#
+# .instagram.com   TRUE   /   FALSE   1696000000   sessionid   YOUR_SESSION_ID_HERE
+# .twitter.com     TRUE   /   FALSE   1696000000   auth_token  YOUR_AUTH_TOKEN_HERE
