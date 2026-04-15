@@ -1,0 +1,67 @@
+name: nearbyshare
+description: "Cross-platform Wi-Fi Direct P2P file sharing and chat app"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  provider: ^6.1.2
+  
+  # Database
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4
+
+  # Encryption
+  pointycastle: ^3.9.1
+  encrypt: ^5.0.3
+  cryptography: ^2.7.0
+
+  # Networking / Connectivity
+  flutter_nearby_connections: ^1.1.2
+  web_socket_channel: ^3.0.1
+  
+  # File handling
+  file_picker: ^8.1.6
+  open_file: ^3.5.7
+  mime: ^2.0.0
+  share_plus: ^10.1.4
+  
+  # QR Code
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^6.0.5
+  
+  # UI Components
+  cached_network_image: ^3.4.1
+  flutter_chat_bubble: ^2.0.2
+  percent_indicator: ^4.2.3
+  shimmer: ^3.0.0
+  
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  permission_handler: ^11.3.1
+  device_info_plus: ^11.2.0
+  connectivity_plus: ^6.1.1
+  shared_preferences: ^2.3.4
+  collection: ^1.19.1
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/icons/
+    - assets/images/
